@@ -1,0 +1,13 @@
+### 3. Gün: Veritabanı Modelleri ve İlişkilerin Kurulması
+
+
+
+- Projenin veritabanı şemasını oluşturacak ana domain modelleri (Appointment, Category, Note) C# ortamında tasarlandı.
+
+- Tablolar arasında veri bütünlüğünü korumak adına gerekli olan bire çok (One-to-Many) navigation property ilişkileri kuruldu (Örn: Bir kullanıcının birden fazla talep oluşturabilmesi).
+
+- Taleplerin mevcut aşamalarını ve süreçlerini yönetebilmek amacıyla Durum adında bir enum yapısı kurgulandı.
+
+- Namespace uyuşmazlığından kaynaklanan derleme hataları isim alanları TalepYonetim.Domain.Entities altında eşitlenerek çözüldü ve projenin başarıyla derlendiği doğrulandı.
+
+- İZBB tarafından stajyerler için zorunlu kılınan İSG eğitimi tamamlandı.
