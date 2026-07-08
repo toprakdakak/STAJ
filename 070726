@@ -1,0 +1,5 @@
+###  2. Gün: Proje İskeleti ve Klasör Yapısı
+
+- .NET 10 Web API (Controller-based) projesi oluşturuldu.
+- Proje içinde mimari düzeni sağlamak için gerekli klasörler (Controllers, Services, Data / Infrastructure, Entities, DTOs, Validators, Middlewares) açıldı.
+- Sistemin ayakta olduğunu doğrulamak için ilk GET /api/health endpoint'i yazıldı.
