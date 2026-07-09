@@ -1,0 +1,6 @@
+Bugün projenin temel yapısını oluşturmaya devam ettim. 
+Entities ve Enums klasörlerini oluşturarak sistemde kullanılacak temel sınıfları ve enum yapılarını hazırladım. 
+Entity'ler arasındaki ilişkileri planlayıp ileride kullanılacak veritabanı yapısına uygun şekilde düzenledim. 
+Kodları derleyerek herhangi bir hata olup olmadığını kontrol ettim ve gerekli düzenlemeleri yaptım. 
+Ayrıca Git ve GitHub kullanımını öğrenerek proje için repository oluşturdum, yaptığım değişiklikleri commit edip GitHub'a gönderdim. 
+Bu sayede hem projenin temel altyapısını hazırlamış hem de versiyon kontrol sistemi kullanımı konusunda deneyim kazanmış oldum.
