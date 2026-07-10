@@ -1,0 +1,5 @@
+**Staj Günlüğü – 10 Temmuz 2026**
+
+* Entity Framework Core için gerekli NuGet paketlerini ekleyerek SQL Server bağlantısını yapılandırdım.
+* **AppDbContext** sınıfını oluşturup entity'leri **DbSet** olarak tanımladım, ilişkilerdeki cascade delete sorununu **Restrict** ile çözdüm.
+* **appsettings.json** ve **Program.cs** ayarlarını tamamlayıp projenin sorunsuz şekilde derlendiğini kontrol ettim.
